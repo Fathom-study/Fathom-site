@@ -1,0 +1,96 @@
+/* Fathom's Deep theme, from Design/tokens.css in the app repo. */
+@font-face {
+  font-family: "Fraunces";
+  src: url("../fonts/Fraunces.ttf") format("truetype");
+  font-weight: 100 900;
+  font-display: swap;
+}
+@font-face {
+  font-family: "Instrument Sans";
+  src: url("../fonts/InstrumentSans.ttf") format("truetype");
+  font-weight: 400 700;
+  font-display: swap;
+}
+
+:root {
+  /* Darker than the design's #07131f, to match the app. */
+  --abyss: #030d1a;
+  --surface: #0d1e2e;
+  --line: #22405a;
+  --ink: #e6eef2;
+  --ink-muted: #8fa6b6;
+  --glow: #4fe0c8;
+  --space-2: 8px;
+  --space-4: 16px;
+  --space-6: 24px;
+  --space-8: 32px;
+  --space-12: 48px;
+  --radius-lg: 20px;
+  --font-display: "Fraunces", Georgia, serif;
+  --font-sans: "Instrument Sans", system-ui, sans-serif;
+  color-scheme: dark;
+}
+
+* { box-sizing: border-box; }
+
+body {
+  margin: 0;
+  background: var(--abyss);
+  color: var(--ink);
+  font: 400 16px/24px var(--font-sans);
+}
+
+main {
+  max-width: 680px;
+  margin: 0 auto;
+  padding: var(--space-12) var(--space-4);
+}
+
+.logo {
+  display: block;
+  height: 40px;
+  width: auto;
+  margin-bottom: var(--space-12);
+}
+
+h1 {
+  font: 500 40px/44px var(--font-display);
+  margin: 0 0 var(--space-2);
+}
+
+h2 {
+  font: 500 28px/34px var(--font-display);
+  margin: var(--space-12) 0 var(--space-4);
+}
+
+p, ul { margin: 0 0 var(--space-4); }
+li { margin-bottom: var(--space-2); }
+
+.meta {
+  color: var(--ink-muted);
+  font-size: 12px;
+  line-height: 16px;
+}
+
+.summary {
+  background: var(--surface);
+  border-radius: var(--radius-lg);
+  padding: var(--space-6);
+  margin: var(--space-8) 0;
+}
+.summary p:last-child { margin-bottom: 0; }
+
+a { color: var(--glow); }
+a:focus-visible {
+  outline: 2px solid var(--glow);
+  outline-offset: 2px;
+}
+
+footer {
+  margin-top: var(--space-12);
+  padding-top: var(--space-6);
+  border-top: 1px solid var(--line);
+  color: var(--ink-muted);
+  font-size: 12px;
+  line-height: 16px;
+}
